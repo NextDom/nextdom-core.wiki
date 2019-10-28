@@ -1,0 +1,7 @@
+L'ensemble des développements est réalisé sur la branche branche __develop__
+Une fois l'ensemble des points de la [roadmap](https://github.com/NextDom/nextdom-core/projects/14) validés, une version est taggée en release candidate (exemple : 0.8.0-RC0).
+Le numéro de RC est incrémenté jusqu'à validation globale du paquet.
+Chaque RC est proposé via un paquet debian accessible sur le dépôt debian-dev.
+Une fois le paquet validé, la branche develop est mergé sur la branche master et le paquet est généré sur le dépôt debian (exemple : 0.8.0).
+Si des bugs sont découverts à la suite, ils seront corrigés dans une version (exemple : 0.8.1). les versions mineures n'auront pas de release candidate afin d'accéléré le processus.
+Si possible, les versions mineures ne devront pas contenir de nouveautés prévues pour la version suivante, sauf si celles-ci sont déjà présentes dans la branche develop.
