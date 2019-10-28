@@ -1,6 +1,6 @@
 L'ensemble des développements est réalisé sur la branche branche __develop__.
 
-Une fois l'ensemble des points de la [roadmap](https://github.com/NextDom/nextdom-core/projects/14) validés, une version est taggée en release candidate (exemple : 0.8.0-RC0).
+Une fois l'ensemble des points de la [roadmap](https://github.com/NextDom/nextdom-core/projects/14) validés, une version est taggée en release candidate (exemple : 0.7.9-RC0 pour la 0.8.0).
 
 Le numéro de RC est incrémenté jusqu'à validation globale du paquet.
 
